@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="logowebsite.png">
-    <title>Menu | De Zaak</title>
+    <title>De Zaak | Eetcafé-Restaurant Gran Canaria</title>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
     <style>
         * {
@@ -17,10 +17,10 @@
             font-family: 'Lato', sans-serif;
             color: #2C2C2C;
             line-height: 1.6;
-            background-color: #0F0F0F;
+            background-color: #E9E7E2;
         }
 
-        h1, h2, h3 {
+        h1, h2, h3, .logo-text {
             font-family: 'Cormorant Garamond', serif;
         }
 
@@ -60,7 +60,7 @@
         }
 
         #google_translate_element select option {
-            background: #3D3D3D;
+            background: #1A1A1A;
             color: #C9A962;
         }
 
@@ -80,8 +80,10 @@
             top: 0;
             width: 100%;
             background: rgba(26, 26, 26, 0.95);
+            backdrop-filter: blur(10px);
             z-index: 1000;
             padding: 0.5rem 0;
+            transition: all 0.3s ease;
         }
 
         .nav-container {
@@ -126,180 +128,44 @@
             letter-spacing: 1px;
             text-transform: uppercase;
             transition: color 0.3s;
-        }
-
-        .nav-links a:hover, .nav-links a.active {
-            color: #C9A962;
-        }
-
-        /* Desktop Menu Button */
-        .desktop-menu-btn {
-            display: inline-block;
-        }
-
-        .desktop-menu-btn a {
-            color: #C9A962 !important;
-            text-decoration: none;
-            font-size: 1.5rem;
-            padding: 8px 12px;
-            display: block;
-            border: 3px solid #C9A962;
-            border-radius: 4px;
-            background: rgba(26, 26, 26, 0.8);
-        }
-
-        /* Desktop Menu Dropdown - hidden by default */
-        .desktop-menu-dropdown {
-            display: none;
-            position: absolute;
-            left: 0;
-            top: 100%;
-            margin-top: 5px;
-            background: #3D3D3D;
-            min-width: 180px;
-            border: 3px solid #C9A962;
-            border-radius: 4px;
-            z-index: 1001;
-        }
-
-        .desktop-menu-dropdown a {
-            color: #FFFFFF;
-            padding: 12px 16px;
-            display: block;
-            font-size: 0.85rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            transition: all 0.3s;
-            border-bottom: 1px solid rgba(201, 169, 98, 0.2);
-            text-decoration: none;
-        }
-
-        .desktop-menu-dropdown a:last-child {
-            border-bottom: none;
-        }
-
-        .desktop-menu-dropdown a:hover {
-            background: #C9A962;
-            color: #1A1A1A;
-        }
-
-        /* Show dropdown when active */
-        .desktop-menu-dropdown.active {
-            display: block;
-        }
-
-
-
-        .desktop-menu-btn a {
-            color: #C9A962 !important;
-            text-decoration: none;
-            font-size: 1.5rem;
-            padding: 8px 12px;
-            display: block;
-            border: 3px solid #C9A962;
-            border-radius: 4px;
-            background: rgba(26, 26, 26, 0.8);
-        }
-
-
-
-
-
-        .nav-links.menu-open
-
-
-
-        .desktop-menu-item:first-child {
-            border-radius: 4px 4px 0 0;
-        }
-
-        .desktop-menu-item:last-child {
-            border-radius: 0 0 4px 4px;
-        }
-
-        .desktop-menu-item a {
-            color: #FFFFFF;
-            padding: 12px 16px;
-            display: block;
-            font-size: 0.85rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            transition: all 0.3s;
-            border-bottom: 1px solid rgba(201, 169, 98, 0.2);
-        }
-
-        .desktop-menu-item:last-child a {
-            border-bottom: none;
-        }
-
-        .desktop-menu-item a:hover {
-            background: #C9A962;
-            color: #1A1A1A;
-        }
-
-        .nav-links.menu-open
-
-
-
-        /* Dropdown Menu */
-        .dropdown {
             position: relative;
-            display: inline-block;
         }
 
-        .dropbtn {
-            color: #C9A962;
-            text-decoration: none;
-            font-size: 1.5rem;
-            transition: color 0.3s;
-            cursor: pointer;
-            padding: 0.5rem;
-        }
-
-        .dropdown-content {
-            display: none;
+        .nav-links a::after {
+            content: '';
             position: absolute;
-            right: 0;
-            background: #3D3D3D;
-            min-width: 180px;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.5);
-            z-index: 1001;
-            border: 3px solid #C9A962;
-            border-radius: 4px;
-            top: 100%;
-            margin-top: 5px;
-            padding: 5px 0;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: #C9A962;
+            transition: width 0.3s;
         }
 
-        .dropdown-content a {
-            color: #FFFFFF !important;
-            padding: 12px 16px;
-            text-decoration: none;
-            display: block;
-            font-size: 0.85rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            transition: all 0.3s;
-            background: #3D3D3D;
+        .nav-links a:hover {
+            color: #C9A962;
         }
 
-        .dropdown-content a:hover {
-            background: rgba(201, 169, 98, 0.2);
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Desktop Menu link - goud */
+        .desktop-menu-link a {
             color: #C9A962 !important;
         }
 
-        .dropdown:hover .dropdown-content {
-            display: block;
+        .desktop-menu-link a::after {
+            background: #C9A962;
         }
 
-        .dropdown:hover .dropbtn {
-            color: #E8D5A3;
-        }
-
-        /* Page Header */
-        .page-header {
-            height: 40vh;
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+        /* Hero Section */
+        .hero {
+            max-width: none;
+            min-height: 100vh;
+            height: auto;
+            padding: 120px 2rem 60px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('restaurant.jpg');
             background-size: cover;
             background-position: center;
             display: flex;
@@ -307,315 +173,368 @@
             justify-content: center;
             text-align: center;
             color: #FFFFFF;
-            padding-top: 60px;
+            position: relative;
         }
 
-        .page-header h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1rem;
-            font-family: 'Cormorant Garamond', serif;
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem 2rem 3rem;
+            animation: fadeInUp 1s ease;
         }
 
-        .page-header p {
-            font-size: 1.2rem;
-            color: #E8D5A3;
-        }
-
-        .page-header .divider {
-            width: 60px;
-            height: 2px;
-            background: #C9A962;
-            margin: 1.5rem auto;
-        }
-
-        .page-header .divider {
-            width: 60px;
-            height: 2px;
-            background: #C9A962;
-            margin: 1.5rem auto;
-        }
-
-        /* Content */
-        .main-content {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 4rem 2rem 0;
-            background: #0F0F0F;
-        }
-
-        /* Special Offers */
-        .special-offers {
-            background: #3D3D3D;
-            color: white;
-            padding: 2rem;
-            margin-bottom: 1rem;
-            border-radius: 8px;
-            border: 1px solid rgba(201, 169, 98, 0.3);
-        }
-
-        .special-offers h2 {
-            color: #E8D5A3;
-            text-align: center;
+        .hero-logo {
+            width: 280px;
+            height: auto;
             margin-bottom: 2rem;
-            font-size: 1.8rem;
-            font-family: 'Cormorant Garamond', serif;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
         }
 
-        .offers-grid {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-        }
-
-        .offer-card {
-            background: #3D3D3D;
-            padding: 1.5rem;
-            border: 3px solid #C9A962;
-            border-radius: 4px;
-            text-align: center;
-        }
-
-        .offer-card h3 {
+        .hero-subtitle {
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
             color: #E8D5A3;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            font-family: 'Cormorant Garamond', serif;
+            color: #E8D5A3;
+        }
+
+        .hero-location {
             font-size: 1.3rem;
-            margin-bottom: 0.5rem;
+            color: #FFFFFF;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .hero-divider {
+            width: 60px;
+            height: 2px;
+            background: #C9A962;
+            margin: 2rem auto;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        .scroll-indicator span {
+            display: block;
+            width: 20px;
+            height: 20px;
+            border-bottom: 2px solid #C9A962;
+            border-right: 2px solid #C9A962;
+            transform: rotate(45deg);
+        }
+
+        /* Sections General */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: #1A1A1A;
+            margin-bottom: 1rem;
             font-family: 'Cormorant Garamond', serif;
         }
 
-        .offer-card .price {
-            font-size: 1.8rem;
+        .section-header .divider {
+            width: 50px;
+            height: 2px;
+            background: #C9A962;
+            margin: 0 auto;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .welcome::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(201,169,98,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .welcome-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .welcome-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2C2C2C;
+        }
+
+        .welcome-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .highlight {
             color: #C9A962;
             font-weight: 700;
-            margin: 0.5rem 0;
+        }
+
+        .welcome-image {
+            position: relative;
+            border: 1px solid rgba(201, 169, 98, 0.5);
+            border-radius: 6px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .welcome-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 4px;
+            display: block;
+        }
+
+        /* Features */
+        .features {
+            max-width: none;
+            padding: 5rem 2rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+            border: 1px solid rgba(201, 169, 98, 0.55);
+            transition: border-color 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: #C9A962;
+        }
+
+        .feature-icon {
+            font-size: 1.6rem;
+            color: #C9A962;
+            width: 70px;
+            height: 70px;
+            border: 1px solid #C9A962;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover .feature-icon {
+            background: #C9A962;
+            color: #1A1A1A;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #1A1A1A;
             font-family: 'Cormorant Garamond', serif;
         }
 
-        .offer-card p, .offer-card li {
-            color: #bbb;
-            font-size: 0.9rem;
+        .feature-card p {
+            color: #555;
+            font-size: 0.95rem;
         }
 
-        .offer-card ul {
+        /* Promotions Preview - GECENTREERD */
+        .promotions {
+            background: transparent;
+        }
+
+        .promo-grid {
+            display: flex;
+            justify-content: center;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .promo-card {
+            background: transparent;
+            padding: 2.5rem;
+            border: 1px solid #C9A962;
+            transition: transform 0.3s;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .promo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .promo-card h3 {
+            font-size: 1.5rem;
+            color: #1A1A1A;
+            margin-bottom: 1rem;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .promo-card .price {
+            font-size: 2rem;
+            color: #C9A962;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+
+        .promo-card ul {
             list-style: none;
-            margin-top: 0.5rem;
+            margin: 1rem 0;
             padding-left: 0;
             text-align: center;
         }
 
-        .offer-card ul li {
-            padding: 0.2rem 0;
+        .promo-card ul li {
+            padding: 0.3rem 0;
+            color: #555;
             text-align: center;
         }
 
-        /* Menu Category */
-        .menu-category {
-            margin-bottom: 3rem;
-            padding-top: 1rem;
+        .promo-card ul li::before {
+            content: '\2022';
+            color: #C9A962;
+            margin-right: 0.5rem;
         }
 
-        .menu-category:first-of-type {
-            padding-top: 0;
+        /* Menu CTA */
+        .menu-cta {
+            max-width: none;
+            background: #1A1A1A;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 4rem 2rem;
         }
 
-        .category-header {
-            background: #3D3D3D;
+        .menu-cta h2 {
             color: #E8D5A3;
-            padding: 1rem 1.5rem;
+            font-size: 2.5rem;
             margin-bottom: 1rem;
-            border: 3px solid #C9A962;
-            border-radius: 4px;
-            text-align: center;
-        }
-
-        .category-header h2 {
-            font-size: 1.6rem;
-            margin-bottom: 0.2rem;
             font-family: 'Cormorant Garamond', serif;
-            text-align: center;
         }
 
-        .category-header p {
-            color: #888;
-            font-size: 0.9rem;
-            font-style: italic;
-            text-align: center;
-        }
-
-        /* Menu Item */
-        .menu-item {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            padding: 1.2rem 1rem;
-            border: 1px solid rgba(201, 169, 98, 0.3);
-            background: #3D3D3D;
-            margin-bottom: 0.5rem;
-            border-radius: 4px;
-            transition: all 0.3s ease;
-            position: relative;
-        }
-
-        .menu-item:hover {
-            border-color: #C9A962;
-            background: #4A4A4A;
-            transform: translateY(-2px);
-        }
-
-        .klassieker-badge {
-            position: absolute;
-            top: -1px;
-            left: 15px;
-            background: linear-gradient(135deg, #C9A962 0%, #E8D5A3 50%, #C9A962 100%);
-            color: #1A1A1A;
-            font-size: 0.75rem;
-            font-weight: 700;
-            padding: 4px 12px;
-            border-radius: 0 0 8px 8px;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            box-shadow: 0 2px 8px rgba(201, 169, 98, 0.4);
-            z-index: 10;
-        }
-
-        .klassieker-badge::before {
-            content: '➜ ';
-            font-size: 0.9rem;
-        }
-
-        .item-info {
-            flex: 1;
-            text-align: center;
-        }
-
-        .item-info h3 {
+        .menu-cta p {
             font-size: 1.2rem;
-            color: #E8D5A3;
-            margin-bottom: 0.3rem;
-            font-family: 'Cormorant Garamond', serif;
-            text-align: center;
-        }
-
-        .item-info .desc {
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
             color: #aaa;
-            font-size: 0.9rem;
-            text-align: center;
         }
 
-        .item-price {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 1.4rem;
-            color: #C9A962;
-            font-weight: 400;
-            margin-left: 0;
-            margin-top: 0.5rem;
-            white-space: nowrap;
-        }
-
-        /* Footer */
-        footer {
-            background: #0F0F0F;
-            color: #888;
-            padding: 3rem 2rem;
-            text-align: center;
-        }
-
-        .footer-logo {
-            margin-bottom: 1rem;
-        }
-
-        .footer-logo img {
-            height: 80px;
-            width: auto;
-        }
-
-        .footer-logo-text {
-            font-family: 'Cormorant Garamond', serif;
-            color: #C9A962;
-            font-size: 2rem;
-            margin-top: 0.5rem;
-        }
-
-        .footer-contact a {
-            color: #C9A962;
+        .menu-btn {
+            display: inline-block;
+            background: #C9A962;
+            color: #1A1A1A;
+            padding: 1rem 2.5rem;
             text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 50px;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
 
-        /* Mobile */
+        .menu-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(201,169,98,0.3);
+        }
 
+        /* Opening Hours */
+        .hours {
+            background: transparent;
+        }
 
-        @media (max-width: 768px) {
+        .hours-card {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 3rem;
+            border: 1px solid #C9A962;
+            text-align: center;
+        }
 
+        .hours-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: #1A1A1A;
+            font-family: 'Cormorant Garamond', serif;
+        }
 
-            .dropdown {
-                display: none;
-            }
+        .hours-list {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
 
-            #google_translate_element {
-                position: fixed;
-                top: 60px;
-                right: 10px;
-                background: rgba(26, 26, 26, 0.95);
-                padding: 6px 10px;
-                border-radius: 4px;
-                border: 1px solid rgba(201, 169, 98, 0.4);
-            }
+        .hours-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.1rem;
+        }
 
-            .page-header h1 {
-                font-size: 2.5rem;
-            }
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
 
-            .offers-grid {
-                flex-direction: column;
-                align-items: center;
-            }
+        .hours-list .day {
+            font-weight: 700;
+            color: #1A1A1A;
+        }
 
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(26, 26, 26, 0.98);
-                flex-direction: column;
-                padding: 1rem;
-                gap: 1rem;
-            }
+        .hours-list .time {
+            color: #C9A962;
+            font-weight: 600;
+        }
 
-            .nav-links.active {
-                display: flex;
-            }
+        .hours-note {
+            background: #1A1A1A;
+            color: #FFFFFF;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            font-style: italic;
+        }
 
-            /* Mobile menu-item already centered above */
-
-            /* Mobile item-price already centered above */
-
-            .main-content {
-                padding: 2rem 1.5rem 0;
-            }
-
-            #google_translate_element {
-                top: 60px;
-                right: 10px;
-            }
-
-            .klassieker-badge {
-                font-size: 0.7rem;
-                padding: 2px 8px;
-                left: 5px;
-                top: 2px;
-                border-radius: 0 0 4px 4px;
-                letter-spacing: 0.6px;
-                transform: scale(1);
-                transform-origin: top left;
-                line-height: 1;
-            }
-            .klassieker-badge::before {
-                font-size: 0.7rem;
-            }}
-
-
+        /* Reservation */
         .reservation {
+            max-width: none;
             background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('restaurant.jpg');
             background-size: cover;
             background-attachment: fixed;
@@ -658,79 +577,444 @@
             box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
         }
 
+        /* Footer */
+        footer {
+            background: #0F0F0F;
+            color: #888;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            text-align: left;
+            margin-bottom: 2.5rem;
+        }
+
+        .footer-col h4 {
+            color: #C9A962;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-col p {
+            margin-bottom: 0.6rem;
+            font-size: 0.95rem;
+        }
+
+        .footer-col-logo {
+            height: 70px;
+            width: auto;
+            margin-bottom: 2.5rem;
+        }
+
+        .footer-col a {
+            color: #C9A962;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-col a:hover {
+            color: #E8D5A3;
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+                text-align: center;
+                gap: 2.5rem;
+            }
+        }
+
+        .footer-logo {
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo img {
+            height: 80px;
+            width: auto;
+        }
+
+        .footer-logo-text {
+            font-family: 'Cormorant Garamond', serif;
+            color: #C9A962;
+            font-size: 2rem;
+            margin-top: 0.5rem;
+        }
+
+        .footer-contact {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+
+        .footer-contact a {
+            color: #C9A962;
+            text-decoration: none;
+        }
+
+        .footer-bottom {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-5px);
+            }
+        }
+
+        /* Mobile Responsive */
+        .mobile-menu-btn {
+            display: none;
+            color: #C9A962;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero {
+                padding: 100px 1.5rem 40px;
+            }
+
+            .welcome-grid,
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(26, 26, 26, 0.98);
+                flex-direction: column;
+                padding: 1rem;
+                gap: 1rem;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 0.5rem 0;
+                border-bottom: 1px solid #333;
+            }
+
+            .hours-list li {
+                flex-direction: column;
+                gap: 0.3rem;
+            }
+
+            section {
+                padding: 3rem 1.5rem;
+            }
+
+            .hero-logo {
+                width: 220px;
+            }
+
+            #google_translate_element {
+                top: 60px;
+                right: 10px;
+            }
+        }
+
         html {
             scroll-behavior: smooth;
         }
 
-        /* Kerst link bovenaan */
-        .kerst-toplink-bar {
+        /* Vaste reserveerbalk */
+        body {
+            padding-bottom: 54px;
+        }
+
+        .reserve-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
             background: #1A1A1A;
+            border-top: 2px solid #C9A962;
             text-align: center;
-            padding: 1.8rem 1.5rem;
-            border-bottom: 2px solid #C9A962;
+            padding: 0.85rem 1rem;
+            z-index: 1500;
         }
 
-        .kerst-toplink-cta {
-            font-weight: 700;
-            color: #C9A962;
-        }
-
-        .kerst-toplink {
-            display: inline-block;
+        .reserve-bar a {
             color: #E8D5A3;
             text-decoration: none;
-            font-size: 1.05rem;
-            border: 1px solid #C9A962;
-            border-radius: 6px;
-            padding: 0.9rem 2.2rem;
-            background: rgba(15, 15, 15, 0.9);
-            transition: all 0.3s;
-            line-height: 1.7;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-size: 0.95rem;
         }
 
-        .kerst-toplink:hover {
-            border-color: #C9A962;
-            color: #C9A962;
+        /* Reviews Slider */
+        .reviews-section {
+            max-width: none;
+            background: #0F0F0F;
+            color: #FFFFFF;
+            padding: 5rem 2rem;
+            text-align: center;
         }
 
-        /* Kerstmenu */
-        .christmas-banner {
+        .maps-section {
+            max-width: none;
+        }
+
+        .reviews-section .section-header h2 {
+            color: #E8D5A3;
+            font-size: 2.5rem;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .reviews-slider-container {
             max-width: 800px;
             margin: 0 auto;
-            padding: 0 2rem 4rem;
-            scroll-margin-top: 80px;
-        }
-
-        .christmas-box {
+            position: relative;
             background: #0F0F0F;
             border: 2px solid #C9A962;
             border-radius: 8px;
-            padding: 3rem 2.5rem;
+            padding: 3rem 2.5rem 2rem;
+            box-shadow: 0 10px 40px rgba(201, 169, 98, 0.15);
+        }
+
+        .reviews-slider-container::before {
+            content: '"';
+            position: absolute;
+            top: 1rem;
+            left: 2rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4rem;
+            color: rgba(201, 169, 98, 0.2);
+            line-height: 1;
+        }
+
+        .reviews-slider {
+            position: relative;
+            min-height: 200px;
+        }
+
+        .review-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transform: translateX(30px);
+            transition: all 0.6s ease;
+            pointer-events: none;
+        }
+
+        .review-slide.active {
+            opacity: 1;
+            transform: translateX(0);
+            position: relative;
+            pointer-events: auto;
+        }
+
+        .review-stars {
+            color: #C9A962;
+            font-size: 1.8rem;
+            letter-spacing: 4px;
+            margin-bottom: 1.5rem;
+        }
+
+        .review-text {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: #ddd;
+            font-style: italic;
+            max-width: 700px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .review-author {
+            color: #C9A962;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .reviews-dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 2rem;
+        }
+
+        .reviews-dots .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(201, 169, 98, 0.3);
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .reviews-dots .dot.active {
+            background: #C9A962;
+        }
+
+        @media (max-width: 768px) {
+            .reviews-section {
+                padding: 3rem 1.5rem;
+            }
+            .reviews-slider-container {
+                padding: 2.5rem 1.5rem 1.5rem;
+            }
+            .reviews-slider-container::before {
+                font-size: 3rem;
+                top: 0.5rem;
+                left: 1rem;
+            }
+            .review-text {
+                font-size: 1rem;
+            }
+            .reviews-slider {
+                min-height: 260px;
+            }
+        }
+
+
+        /* Kerst popup */
+        .kerst-modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.75);
+            z-index: 10000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .kerst-modal-overlay.open {
+            display: flex;
+        }
+
+        .kerst-modal {
+            position: relative;
+            background: #0F0F0F;
+            border: 2px solid #C9A962;
+            border-radius: 8px;
+            max-width: 640px;
+            width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
+            padding: 3rem 2.5rem 2.5rem;
             text-align: center;
             box-shadow: 0 10px 40px rgba(201, 169, 98, 0.15);
         }
 
-
-        .s2 { top: 24%; right: 7%; font-size: 0.9rem; animation-delay: 0.6s; }
-        .s4 { top: 64%; right: 5%; font-size: 1rem; animation-delay: 1.8s; }
-        .s6 { bottom: 14%; right: 13%; font-size: 1.2rem; animation-delay: 1.5s; color: #E8D5A3; }
-        .s8 { bottom: 8%; left: 47%; font-size: 0.8rem; animation-delay: 0.3s; }
-
-            50% { opacity: 1; transform: scale(1.15); }
-        }
-
-        .christmas-title {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 2.2rem;
+        .kerst-modal-close {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 2px solid #C9A962;
+            background: #1A1A1A;
             color: #C9A962;
-            margin-bottom: 1rem;
+            font-size: 1.6rem;
+            line-height: 1;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            z-index: 10;
         }
 
-        .christmas-divider {
-            width: 50px;
-            height: 2px;
+        .kerst-modal-close:hover {
             background: #C9A962;
-            margin: 1rem auto 1.5rem;
+            color: #1A1A1A;
+        }
+
+        .kerst-heropen-btn {
+            display: block;
+            width: fit-content;
+            margin: 1.5rem auto 0;
+            color: #E8D5A3;
+            text-decoration: none;
+            font-size: 1rem;
+            border: 1px solid #C9A962;
+            border-radius: 6px;
+            padding: 0.8rem 1.8rem;
+            background: rgba(15, 15, 15, 0.9);
+            transition: all 0.3s;
+            cursor: pointer;
+            font-family: 'Lato', sans-serif;
+        }
+
+        .kerst-heropen-btn:hover {
+            border-color: #C9A962;
+            color: #C9A962;
+        }
+
+        .openings-lijn {
+            color: #E8D5A3;
+            font-size: 0.95rem;
+            margin-top: 1.6rem;
+            display: inline-block;
+            border: 1px solid rgba(201, 169, 98, 0.55);
+            border-radius: 4px;
+            padding: 0.6rem 1.6rem;
+            background: rgba(26, 26, 26, 0.6);
+        }
+
+        .openings-lijn-licht {
+            display: inline-block;
+            border: 1px solid rgba(201, 169, 98, 0.55);
+            border-radius: 4px;
+            padding: 0.7rem 1.8rem;
+            text-align: center;
+            color: #1A1A1A;
+            font-weight: 700;
+            font-size: 1rem;
+            margin-bottom: 2rem;
         }
 
         .christmas-sub {
@@ -783,14 +1067,13 @@
             padding-left: 1.2rem;
             position: relative;
             text-align: left;
-            line-height: 1.7;
         }
 
         .kerst-lijst li::before {
             content: '';
             position: absolute;
             left: 0;
-            top: 0.6em;
+            top: 0.55em;
             width: 6px;
             height: 6px;
             border-radius: 50%;
@@ -826,7 +1109,9 @@
             font-size: 1.9rem;
             color: #E8D5A3;
             font-weight: 700;
-            margin: 1.8rem auto 0;
+            margin-top: 1.8rem;
+            margin-left: auto;
+            margin-right: auto;
             max-width: 460px;
             line-height: 1;
             border-top: 1px solid rgba(201, 169, 98, 0.22);
@@ -840,6 +1125,20 @@
             margin-bottom: 1.2rem;
         }
 
+        .christmas-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.2rem;
+            color: #E8D5A3;
+            margin-bottom: 1rem;
+        }
+
+        .christmas-divider {
+            width: 50px;
+            height: 2px;
+            background: #C9A962;
+            margin: 1rem auto 1.5rem;
+        }
+
         .christmas-highlight {
             color: #E8D5A3;
             font-weight: 700;
@@ -848,29 +1147,7 @@
             margin-top: 0.5rem;
         }
 
-        .menu-btn {
-            display: inline-block;
-            background: #C9A962;
-            color: #1A1A1A;
-            padding: 1rem 2.5rem;
-            text-decoration: none;
-            font-size: 1.1rem;
-            font-weight: 700;
-            border-radius: 50px;
-            transition: all 0.3s;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .menu-btn:hover {
-            transform: scale(1.05);
-            box-shadow: 0 10px 30px rgba(201, 169, 98, 0.3);
-        }
-
         @media (max-width: 768px) {
-            .christmas-box {
-                padding: 2.5rem 1.5rem;
-            }
             .christmas-title {
                 font-size: 1.8rem;
             }
@@ -880,27 +1157,30 @@
             .christmas-sub {
                 letter-spacing: 2px;
             }
-            .christmas-box .menu-btn {
+            .kerst-modal {
+                padding: 2.5rem 1.3rem 2rem;
+                max-height: 88vh;
+            }
+            .kerst-modal .menu-btn {
                 padding: 0.7rem 1.6rem;
                 font-size: 0.9rem;
             }
         }
+
     </style>
 
-
-
-    <meta name="description" content="Bekijk het volledige menu van De Zaak in Playa del Inglés, Gran Canaria. Voorgerechten, hoofdgerechten, kindermenu, desserts en speciale aanbiedingen. Reserveer via WhatsApp +34 673 661 461.">
-    <meta name="keywords" content="menu, restaurant, eetcafé, Gran Canaria, Playa del Inglés, spareribs, schnitzel, carpaccio, kindermenu">
+    <meta name="description" content="Eetcafé-Restaurant De Zaak in C.C. Gran Chaparral, Playa del Inglés, Gran Canaria. Kerstavond en 1e Kerstdag vol gereserveerd; 2e Kerstdag à la carte. Geopend ma t/m vr 18:00-23:00. Reserveer via WhatsApp +34 673 661 461.">
+    <meta name="keywords" content="restaurant, eetcafé, Gran Canaria, Playa del Inglés, diner, speciaalbieren, wijnen, reserveren">
     <meta name="author" content="De Zaak">
-    <meta property="og:title" content="Menu | De Zaak - Eetcafé-Restaurant Gran Canaria">
-    <meta property="og:description" content="Bekijk ons volledige menu met voorgerechten, hoofdgerechten, kindermenu en desserts. Speciale 3-gangen keuzemenu voor €27,75.">
+    <meta property="og:title" content="De Zaak | Eetcafé-Restaurant Gran Canaria">
+    <meta property="og:description" content="Heerlijk eten, mooie wijnen en speciaalbieren in een sfeervolle ambiance. Geopend ma t/m vr 18:00-23:00. C.C. Gran Chaparral, Playa del Inglés.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.eetcafedezaak.com/menu.html">
+    <meta property="og:url" content="https://www.eetcafedezaak.com/">
     <meta property="og:image" content="https://www.eetcafedezaak.com/logowebsite.png">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="canonical" href="https://www.eetcafedezaak.com/menu.html">
+    <link rel="canonical" href="https://www.eetcafedezaak.com/">
 
-    <!-- Schema.org Restaurant Menu Structured Data -->
+    <!-- Schema.org Restaurant Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -932,417 +1212,297 @@
       ],
       "menu": "https://www.eetcafedezaak.com/menu.html",
       "servesCuisine": ["Nederlands", "Europees"],
+      "paymentAccepted": "Cash, Credit Card",
+      "currenciesAccepted": "EUR",
       "acceptsReservations": "True"
     }
     </script>
+<base target="_blank">
+<base target="_blank">
 </head>
 <body>
 
+    <!-- Google Translate Widget -->
+    <div id="google_translate_element">
+        <span class="translate-label">🌐 Language</span>
+    </div>
+
+    <!-- Navigation -->
     <nav>
         <div class="nav-container">
             <a href="index.html" class="nav-logo" target="_self">
                 <img src="logo.png" alt="De Zaak">
                 <span class="nav-logo-text">De Zaak</span>
             </a>
-            <div class="desktop-menu-btn"><a href="#" onclick="toggleDesktopMenu(); return false;">☰</a></div>
-            <div class="desktop-menu-dropdown" id="desktopMenu">
-                <a href="index.html" target="_self">Home</a>
-                <a href="menu.html" target="_self">Menu</a>
-            </div>
-            <div id="google_translate_element">
-                <span class="translate-label">🌐 Language</span>
-            </div>
+            <ul class="nav-links">
+                <li class="desktop-menu-link"><a href="menu.html" target="_self">Menu</a></li>
+            </ul>
+            <div class="mobile-menu-btn" onclick="toggleMenu()">☰</div>
         </div>
     </nav>
 
-    <div class="page-header">
-        <div>
-            <h1>Ons Menu</h1>
-            <div class="divider"></div>
-            <p>Verfijnde gerechten bereid met passie</p>
-            <p>Scroll naar beneden voor het kindermenu</p>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="logo.png" alt="De Zaak" class="hero-logo">
+            <h1>Welkom bij Eetcafé-Restaurant de Zaak</h1>
+            <p class="hero-location">Gran Canaria • Playa del Inglés</p>
+            <div class="hero-divider"></div>
+            <p style="color: #E8D5A3;">Heerlijk eten, mooie wijnen en speciaalbieren in een sfeervolle ambiance</p>
+            <p class="openings-lijn"><span style="font-weight: 700; color: #FFFFFF;">🎄 Kerstavond en 1e Kerstdag vol gereserveerd</span><br>
+            2e Kerstdag à la carte 🎄</p>
+            <p class="openings-lijn">Wij zijn geopend van maandag tot en met vrijdag<br>
+            <span style="font-weight: 700; color: #FFFFFF;">Op zaterdag en zondag zijn wij gesloten</span></p>
         </div>
-    </div>
-
-    <div class="kerst-toplink-bar">
-        <div class="kerst-toplink">🎄 Kerst bij en met Eetcafé de Zaak<br>
-        <span class="kerst-toplink-cta">Kerstavond en 1e Kerstdag vol gereserveerd<br>
-        2e Kerstdag à la carte</span> 🎄</div>
-    </div>
-
-    <div class="main-content">
-
-        <div class="special-offers">
-            <h2>Speciale Aanbiedingen</h2>
-            <div class="offers-grid">
-                <div class="offer-card">
-                    <h3>3 Gangen Keuze Menu</h3>
-                    <div class="price">€27,75</div>
-                    <ul>
-                        <li>• Voorgerecht: kaaskroketjes of Iberico ham</li>
-                        <li>• Hoofdgerecht: varkenshaassaté of kip piri-piri</li>
-                        <li>• Dessert: ijs met slagroom of koffie/thee</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <!-- Voorgerechten -->
-        <div class="menu-category">
-            <div class="category-header">
-                <h2>Voorgerechten</h2>
-                <p>Om het etentje lekker te beginnen</p>
-            </div>
-            <div class="menu-item">
-                <span class="klassieker-badge">De Zaak Klassieker</span>
-                <div class="item-info">
-                    <h3>Carpaccio</h3>
-                    <p class="desc">Dun gesneden ossenhaas van Black Angus, Old Amsterdam, pesto, plukje sla, gekleurde tomaatjes, honing-mosterdsaus en balsamico</p>
-                </div>
-                <div class="item-price">€13,95</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Groenten Tomatensoep</h3>
-                    <p class="desc">Huisgemaakte tomatensoep met groentes en balletjes gehakt</p>
-                </div>
-                <div class="item-price">€7,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Uiensoep</h3>
-                    <p class="desc">Onze enige echte uiensoep, boordevol met Old Amsterdam, vers afgebakken broodje en knoflooksaus</p>
-                </div>
-                <div class="item-price">€8,00</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Soep Duo</h3>
-                    <p class="desc">Voor wie niet kan kiezen! 2 kleine soepjes, 1 uiensoepje en 1 groenten tomatensoepje, geserveerd met een vers afgebakken broodje en knoflooksaus</p>
-                </div>
-                <div class="item-price">€8,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Broodplankje met onze Smul-Sauzen</h3>
-                    <p class="desc">3 vers afgebakken broodjes met onze Kerrie en Knoflook Smul-Saus</p>
-                </div>
-                <div class="item-price">€6,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Taartje van Kip en Mango</h3>
-                    <p class="desc">Taartje van kip, aangemaakt met onze eigen kerrie-smulsaus en mango chutney</p>
-                </div>
-                <div class="item-price">€9,85</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Focaccia met Gerookte Zalm</h3>
-                    <p class="desc">Vers afgebakken focaccia met gerookte zalm, rode ui, citroen en kruiden-mayo</p>
-                </div>
-                <div class="item-price">€14,00</div>
-            </div>
-            <div class="menu-item">
-                <span class="klassieker-badge">De Zaak Klassieker</span>
-                <div class="item-info">
-                    <h3>Gefrituurde Garnalen</h3>
-                    <p class="desc">5 heerlijk gefrituurde garnalen met groentes en sweet chilisaus</p>
-                </div>
-                <div class="item-price">€10,35</div>
-            </div>
-            <div class="menu-item">
-                <span class="klassieker-badge">De Zaak Klassieker</span>
-                <div class="item-info">
-                    <h3>Trio van Voorgerechten</h3>
-                    <p class="desc">Een trio van onze toppers: gerookte zalm, kip-mango taartje en carpaccio</p>
-                </div>
-                <div class="item-price">€13,95</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Kipdippers</h3>
-                    <p class="desc">Mals gepaneerde kipdippers met een lekkere baconaise saus</p>
-                </div>
-                <div class="item-price">€9,85</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Focaccia met Serranoham</h3>
-                    <p class="desc">Vers afgebakken focaccia met serranoham, cherrytomaatjes en onze kruidenmayo</p>
-                </div>
-                <div class="item-price">€11,50</div>
-            </div>
-        </div>
-
-        <!-- Salades -->
-        <div class="menu-category">
-            <div class="category-header">
-                <h2>Verse Maaltijdsalades</h2>
-                <p>Met groentes, vers afgebakken stokbroodje en onze eigen kruidenmayo</p>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Carpaccio Salade</h3>
-                    <p class="desc">Sla, groentes, Old Amsterdam, pesto, balsamico, honingmosterdsaus en vers afgebakken broodje</p>
-                </div>
-                <div class="item-price">€18,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Gerookte Zalm Salade</h3>
-                    <p class="desc">Sla, groentes, vers gerookte zalm, honingmosterdsaus en vers afgebakken broodje</p>
-                </div>
-                <div class="item-price">€19,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Ossenhaaspuntjes Salade</h3>
-                    <p class="desc">Sla, groentes, malse ossenhaas met ui en paprika, gebakken in sweet-chilisaus, gefrituurde uitjes en vers afgebakken broodje</p>
-                </div>
-                <div class="item-price">€21,75</div>
-            </div>
-        </div>
-
-        <!-- Hoofdgerechten -->
-        <div class="menu-category">
-            <div class="category-header">
-                <h2>Hoofdgerechten</h2>
-                <p>Geserveerd met franse frietjes, verse salade en onze beroemde komkommers in zoetzuur</p>
-            </div>
-            <div class="menu-item">
-                <span class="klassieker-badge">De Zaak Klassieker</span>
-                <div class="item-info">
-                    <h3>Malse Varkenshaassaté</h3>
-                    <p class="desc">Met satesaus, gefrituurde uitjes en atjar</p>
-                </div>
-                <div class="item-price">€17,75</div>
-            </div>
-            <div class="menu-item">
-                <span class="klassieker-badge">De Zaak Klassieker</span>
-                <div class="item-info">
-                    <h3>Varkensschnitzel De Zaak</h3>
-                    <p class="desc">Gebakken uitjes, champignons, spekjes, paprika en zigeunersaus</p>
-                </div>
-                <div class="item-price">€18,75</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Cordon Bleu</h3>
-                    <p class="desc">Gevuld met ham en kaas, geserveerd met boontjes en spekjes</p>
-                </div>
-                <div class="item-price">€18,50</div>
-            </div>
-            <div class="menu-item">
-                <span class="klassieker-badge">De Zaak Klassieker</span>
-                <div class="item-info">
-                    <h3>Ossenhaas Biefstuk</h3>
-                    <p class="desc">Malse ossenhaas uit Uruguay (200/220 gram), geserveerd met boontjes en spekjes en naar wens gebakken</p>
-                </div>
-                <div class="item-price">€26,50</div>
-            </div>
-            <div class="menu-item">
-                <span class="klassieker-badge">De Zaak Klassieker</span>
-                <div class="item-info">
-                    <h3>Spareribs</h3>
-                    <p class="desc">Onze huisgemaakte super malse spareribs die zo van het bot vallen, geserveerd met onze kruidenmayo en coleslaw</p>
-                </div>
-                <div class="item-price">€20,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Varkenshaas Medaillons</h3>
-                    <p class="desc">Met gesmolten brie en serranoham, geserveerd met boontjes en spekjes</p>
-                </div>
-                <div class="item-price">€19,00</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Lekkerbekje van Kabeljauw</h3>
-                    <p class="desc">Malse kabeljauw in een krokant jasje</p>
-                </div>
-                <div class="item-price">€18,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Kipreepjes Piri Piri</h3>
-                    <p class="desc">Met ui en paprika en onze huisgemaakte Piri Piri saus</p>
-                </div>
-                <div class="item-price">€18,00</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Oma's Draadjesvlees</h3>
-                    <p class="desc">Heerlijk langzaam gegaard draadjesvlees volgens recept van oma, geserveerd met jus en aardappelpuree</p>
-                </div>
-                <div class="item-price">€19,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Pannetje van de Chef</h3>
-                    <p class="desc">Heerlijk gemarineerde kipfilet en varkenshaas met gebakken ui en paprika, op een bedje van atjar</p>
-                </div>
-                <div class="item-price">€18,50</div>
-            </div>
-        </div>
-
-        <!-- Kinderen -->
-        <div class="menu-category">
-            <div class="category-header">
-                <h2>Voor de Kinderen</h2>
-                <p>Te bestellen tot 14 jaar</p>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Kinder Tomatensoepje</h3>
-                </div>
-                <div class="item-price">€4,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Kinder Kaaskroketje</h3>
-                </div>
-                <div class="item-price">€4,75</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Kinder Spareribs</h3>
-                    <p class="desc">Met frietjes, salade, appelmoes en mayonaise</p>
-                </div>
-                <div class="item-price">€12,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Poffertjes</h3>
-                    <p class="desc">Met poedersuiker en stroop</p>
-                </div>
-                <div class="item-price">€9,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Frikandel</h3>
-                    <p class="desc">Met frietjes, salade, appelmoes en mayonaise</p>
-                </div>
-                <div class="item-price">€9,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Kipnuggets</h3>
-                    <p class="desc">Met frietjes, salade, appelmoes en mayonaise</p>
-                </div>
-                <div class="item-price">€9,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Kindermenu Compleet</h3>
-                    <p class="desc">Voorgerechtje (tomatensoepje of kipstukjes), hoofdgerecht (keuze uit poffertjes, frikandel, kipnuggets of spareribs +€3,00), toetje (kinderijsje of marshmallow kampvuurtje)</p>
-                </div>
-                <div class="item-price">€16,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Marshmallow Kampvuurtje</h3>
-                    <p class="desc">Rooster je eigen marshmallows, met bolletje ijs en 2 toppings</p>
-                </div>
-                <div class="item-price">€7,50</div>
-            </div>
-        </div>
-
-        <!-- Desserts -->
-        <div class="menu-category">
-            <div class="category-header">
-                <h2>Desserts</h2>
-                <p>Om het lekker af te sluiten</p>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Crème Brûlée</h3>
-                    <p class="desc">Verse crème brûlée met gebrande bruine suiker, bolletje ijs en slagroom</p>
-                </div>
-                <div class="item-price">€7,50</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Oreo Cheesecake</h3>
-                    <p class="desc">Oreo cheesecake met bolletje vanille-ijs en slagroom</p>
-                </div>
-                <div class="item-price">€8,95</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Macarons</h3>
-                    <p class="desc">Verschillende smaakjes macarons, vanille-ijs en slagroom</p>
-                </div>
-                <div class="item-price">€8,75</div>
-            </div>
-            <div class="menu-item">
-                <span class="klassieker-badge">De Zaak Klassieker</span>
-                <div class="item-info">
-                    <h3>Proeverij van Desserts</h3>
-                    <p class="desc">3 verschillende kleine desserts met een likeurtje — Onze topper!</p>
-                </div>
-                <div class="item-price">€10,75</div>
-            </div>
-            <div class="menu-item">
-                <div class="item-info">
-                    <h3>Marshmallow Kampvuurtje</h3>
-                    <p class="desc">Rooster je eigen marshmallows, met bolletje ijs en 2 toppings</p>
-                </div>
-                <div class="item-price">€7,50</div>
-            </div>
-            <div class="menu-item" style="padding-top: 0 !important; padding-bottom: 0.3rem !important;">
-                <div class="item-info">
-                    <h3>Special Coffee's</h3>
-                    <p class="desc">Geserveerd met wat lekkers</p>
-                </div>
-                <div class="item-price">€7,75</div>
-            </div>
-        </div>
-
-    </div>
-
-    <section style="text-align: center; padding: 2rem; max-width: 1000px; margin: 0 auto; background: #0F0F0F;">
-        <a href="https://wa.me/34673661461" class="whatsapp-btn" target="_blank" rel="noopener" style="margin-top: 0;">
-            <span>📱</span> Reserveer via WhatsApp
-        </a>
     </section>
 
+    <!-- Welcome Section -->
+    <section id="welcome" class="welcome">
+        <div class="section-header">
+            <h2>Onze Passie</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="welcome-grid">
+            <div class="welcome-text">
+                <p>Wij zijn gevestigd in <span class="highlight">C.C. Gran Chaparral in Playa del Inglés</span>, het bruisende Hollandse hart van Gran Canaria.</p>
 
+                <p>Onze passie en uitdaging is om jullie een <span class="highlight">leuke avond te bezorgen</span>, met heerlijk eten, mooie wijnen en verschillende speciaal bieren van de tap.</p>
 
+                <p>Dit in combinatie met een <span class="highlight">gezellige bediening</span>, een Chefkok en Sous-chef die er alles aan doen om de lekkerste gerechten voor jullie op tafel te zetten, moet toch de juiste combinatie zijn voor een lekker avondje tafelen.</p>
+
+                <p>Vanwege onze kleine keuken en beperkte zitplekken raden wij aan om te reserveren.</p>
+            </div>
+            <div class="welcome-image">
+                <img src="terrace.jpg" alt="Restaurant sfeer">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🍽️</div>
+                <h3>Culinair Genot</h3>
+                <p>Verfijnde gerechten bereid door onze ervaren Chefkok en Sous-chef, met passie voor elk detail</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🍷</div>
+                <h3>Mooie Wijnen</h3>
+                <p>Een zorgvuldig geselecteerde wijnkaart die perfect matcht met onze gerechten</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🍺</div>
+                <h3>Speciaalbieren</h3>
+                <p>Verschillende speciaal bieren van de tap voor de ware liefhebber</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions -->
+    <section id="promotions" class="promotions">
+        <div class="section-header">
+            <h2>Speciale Aanbiedingen</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="promo-grid">
+            <div class="promo-card">
+                <h3>3 Gangen Keuze Menu</h3>
+                <div class="price">€27,75</div>
+                <ul>
+                    <li>Voorgerecht: Belgische kaaskroketjes of Iberico ham kroketjes</li>
+                    <li>Hoofdgerecht: 3 stokjes varkenshaassaté of malse kipreepjes in piri-piri saus</li>
+                    <li>Dessert: 2 bolletjes ijs met slagroom of koffie/thee/cappuccino</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu CTA -->
+    <section class="menu-cta">
+        <h2>Ontdek Ons Volledige Menu</h2>
+        <p>Van voorgerechten tot desserts — bekijk al onze verfijnde gerechten en laat je verleiden door onze culinaire creaties</p>
+        <a href="menu.html" class="menu-btn" target="_self">Bekijk het Menu →</a>
+    </section>
+
+    <!-- Opening Hours -->
+    <section id="hours" class="hours">
+        <div class="section-header">
+            <h2>Openingstijden</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div style="text-align: center;">
+            <p class="openings-lijn-licht">Wij zijn geopend van maandag tot en met vrijdag<br>
+            <span style="color: #C9A962; font-weight: 700;">Op zaterdag en zondag zijn wij gesloten</span></p>
+        </div>
+
+        <div class="hours-card">
+            <h3>Reserveren wordt aanbevolen</h3>
+            <ul class="hours-list">
+                <li>
+                    <span class="day">Maandag - Vrijdag</span>
+                    <span class="time">18:00 - 23:00</span>
+                </li>
+                <li>
+                    <span class="day">Keuken</span>
+                    <span class="time">18:00 - 22:00</span>
+                </li>
+                <li>
+                    <span class="day">Zaterdag &amp; Zondag</span>
+                    <span class="time">Gesloten</span>
+                </li>
+            </ul>
+            <div class="hours-note">
+                Vanwege onze kleine keuken en beperkte zitplekken raden wij aan om te reserveren via WhatsApp
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation -->
     <section id="reservation" class="reservation">
         <h2>Reserveer Nu</h2>
         <div class="divider" style="background: #C9A962; width: 50px; height: 2px; margin: 1rem auto;"></div>
         <p>Stuur ons een WhatsApp berichtje en wij zorgen voor een perfecte tafel in ons gezellige restaurant</p>
-        <a href="https://wa.me/34673661461" class="whatsapp-btn" target="_blank" >
+        <a href="https://wa.me/34673661461" class="whatsapp-btn" target="_blank" rel="noopener">
             <span>📱</span> WhatsApp: +34 673 661 461
         </a>
         <p style="margin-top: 2rem; font-size: 1rem;">C.C. Gran Chaparral, Playa del Inglés, Gran Canaria</p>
     </section>
 
+    <!-- Reviews Slider -->
+    <section class="reviews-section">
+        <div class="section-header">
+            <h2>Dit zeggen onze gasten over ons</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="reviews-slider-container">
+            <div class="reviews-slider">
+                <div class="review-slide active">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Dit is echt een heerlijke plek. Vriendelijk personeel. Super eten, goede prijs-kwaliteitverhouding. Een van de betere plekken in de buurt. Wij hadden de varkenssaté en zij de schnitzel. Beide uitstekend. Altijd druk, reserveer!"</p>
+                    <p class="review-author">— Roy Rentes</p>
+                </div>
+                <div class="review-slide">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Elk jaar komen we hier en worden we verwend met overheerlijke spareribs waarvan het vlees van het bot valt. Bedankt voor het heerlijke eten en de gastvrijheid. We komen snel weer langs."</p>
+                    <p class="review-author">— Henk Hoeboer</p>
+                </div>
+                <div class="review-slide">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Goede service, heerlijk eten, vriendelijk en sociaal personeel! Fantastisch kok. Als je dan toch in Gran Canaria bent."</p>
+                    <p class="review-author">— Wendy Hof</p>
+                </div>
+                <div class="review-slide">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Ontzettend lekker gegeten, heel vriendelijk geholpen en fantastisch voor de kinderen. Echt een aanrader!"</p>
+                    <p class="review-author">— Lianne van Westing</p>
+                </div>
+                <div class="review-slide">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Vorig jaar 2025 voor het eerst daar gegeten. Nu 2026 al reeds 2x daar heerlijk gegeten. Wat je ook besteld, het ziet er niet alleen lekker uit, het smaakt ook fantastisch!! Echt een aanrader!!"</p>
+                    <p class="review-author">— K D</p>
+                </div>
+            </div>
+            <div class="reviews-dots">
+                <span class="dot active" onclick="goToReview(0)"></span>
+                <span class="dot" onclick="goToReview(1)"></span>
+                <span class="dot" onclick="goToReview(2)"></span>
+                <span class="dot" onclick="goToReview(3)"></span>
+                <span class="dot" onclick="goToReview(4)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Maps -->
+    <section class="maps-section" style="background: #0F0F0F; color: #FFFFFF; text-align: center; padding: 2rem 2rem 5rem;">
+        <h2 style="color: #E8D5A3; font-size: 2rem; margin-bottom: 1rem; font-family: 'Cormorant Garamond', serif;">Hier vindt u Eetcafé de Zaak</h2>
+        <div style="width: 50px; height: 2px; background: #C9A962; margin: 1rem auto 2rem;"></div>
+        <p style="color: #aaa; margin-bottom: 2rem; font-size: 1.1rem;">C.C. Gran Chaparral, Playa del Inglés, Gran Canaria</p>
+        <a href="https://maps.google.com/?q=Eetcafe+de+Zaak+Playa+del+Inglés+Gran+Canaria" target="_blank" rel="noopener" style="display: inline-block; background: #C9A962; color: #1A1A1A; padding: 1rem 2.5rem; text-decoration: none; font-size: 1.1rem; font-weight: 700; border-radius: 50px; transition: all 0.3s; text-transform: uppercase; letter-spacing: 1px;">
+            📍 Bekijk op Google Maps
+        </a>
+    </section>
+
+    <!-- Footer -->
     <footer>
-        <div class="footer-logo">
-            <img src="logo.png" alt="De Zaak">
-            <div class="footer-logo-text">De Zaak</div>
+        <div class="footer-content">
+            <img src="logo.png" alt="De Zaak" class="footer-col-logo">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Openingstijden</h4>
+                    <p>Maandag - Vrijdag<br>18:00 - 23:00</p>
+                    <p>Keuken 18:00 - 22:00</p>
+                    <p>Zaterdag &amp; Zondag<br>Gesloten</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>C.C. Gran Chaparral<br>Avenida de Gran Canaria 30<br>Playa del Inglés<br>Gran Canaria</p>
+                    <p><a href="https://wa.me/34673661461" target="_blank" rel="noopener">+34 673 661 461</a></p>
+                </div>
+                <div class="footer-col">
+                    <h4>Route</h4>
+                    <p><a href="https://maps.google.com/?q=Eetcafe+de+Zaak+Playa+del+Inglés+Gran+Canaria" target="_blank" rel="noopener">📍 Bekijk op Google Maps</a></p>
+                    <p>Zo vindt u ons in<br>C.C. Gran Chaparral</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Volg ons</h4>
+                    <p><a href="https://www.facebook.com/dezaakgrancanaria" target="_blank" rel="noopener">Facebook</a></p>
+                    <p><a href="https://www.instagram.com/dezaakgrancanaria/" target="_blank" rel="noopener">Instagram</a></p>
+                    <p>Hou onze socials<br>in de gaten!</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Eetcafé de Zaak Gran Canaria</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem;">Wij hopen u snel te mogen begroeten!</p>
+            </div>
         </div>
-        <p>C.C. Gran Chaparral, Playa del Inglés, Gran Canaria</p>
-        <div class="footer-contact">
-            <p>Reserveren via WhatsApp: <a href="https://wa.me/34673661461" target="_blank">+34 673 661 461</a></p>
-        </div>
-        <p style="margin-top: 1rem; font-size: 0.8rem;">© 2026 De Zaak</p>
     </footer>
 
     <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.background = 'rgba(15, 15, 15, 0.98)';
+                nav.style.boxShadow = '0 2px 20px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.background = 'rgba(26, 26, 26, 0.95)';
+                nav.style.boxShadow = 'none';
+            }
+        });
+
         function toggleMenu() {
             const navLinks = document.querySelector('.nav-links');
             navLinks.classList.toggle('active');
         }
 
-        function toggleDesktopMenu() {
-            var menu = document.getElementById('desktopMenu');
-            if (menu) {
-                menu.classList.toggle('active');
-            }
+        // Reviews Slider
+        let currentReview = 0;
+        const reviewSlides = document.querySelectorAll('.review-slide');
+        const reviewDots = document.querySelectorAll('.reviews-dots .dot');
+        const totalReviews = reviewSlides.length;
+
+        function showReview(index) {
+            reviewSlides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            reviewDots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+            currentReview = index;
         }
+
+        function goToReview(index) {
+            showReview(index);
+        }
+
+        function nextReview() {
+            const next = (currentReview + 1) % totalReviews;
+            showReview(next);
+        }
+
+        setInterval(nextReview, 10000);
 
         // Google Translate
         function googleTranslateElementInit() {
@@ -1353,7 +1513,77 @@
                 autoDisplay: false
             }, 'google_translate_element');
         }
+
+        // Kerst popup
+        function openKerstPopup() {
+            document.getElementById('kerstPopup').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeKerstPopup() {
+            document.getElementById('kerstPopup').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        function closeKerstPopupOverlay(e) {
+            if (e.target === e.currentTarget) {
+                closeKerstPopup();
+            }
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeKerstPopup();
+            }
+        });
+
+        // Popup 1x per bezoekssessie tonen bij bezoek aan de homepage
+        function openKerstPopupEersteKeer() {
+            try {
+                if (sessionStorage.getItem('kerstPopupGetoond') === 'ja') {
+                    return;
+                }
+                sessionStorage.setItem('kerstPopupGetoond', 'ja');
+            } catch (e) {
+                // sessionStorage niet beschikbaar -> gewoon tonen
+            }
+            openKerstPopup();
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', openKerstPopupEersteKeer);
+        } else {
+            openKerstPopupEersteKeer();
+        }
     </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <!-- Kerst popup -->
+    <div class="kerst-modal-overlay" id="kerstPopup" onclick="closeKerstPopupOverlay(event)">
+        <div class="kerst-modal" role="dialog" aria-modal="true" aria-labelledby="kerstPopupTitle">
+            <button type="button" class="kerst-modal-close" onclick="closeKerstPopup()" aria-label="Sluit kerstinformatie">×</button>
+            <div style="border: 1px solid #C9A962; border-radius: 6px; background: rgba(201, 169, 98, 0.08); padding: 0.9rem 1.2rem; margin: 2.4rem 0 1rem 0;">
+                <p style="color: #E8D5A3; font-size: 1rem; line-height: 1.6; font-weight: 600; margin: 0;">
+                    🌴 Vanaf zaterdag 21 november zijn wij gesloten wegens vakantie
+                </p>
+                <p style="color: #C9A962; font-size: 0.9rem; line-height: 1.5; margin: 0.3rem 0 0;">
+                    16 december staan wij weer voor u klaar!
+                </p>
+            </div>
+            <p style="color: rgba(232, 213, 163, 0.85); font-size: 0.95rem; letter-spacing: 1px; margin-bottom: 0.4rem;">Kerst bij en met Eetcafé de Zaak Gran Canaria</p>
+            <h2 class="christmas-title" id="kerstPopupTitle" style="display: flex; align-items: center; justify-content: center; gap: 0.6rem; line-height: 1.2;"><span aria-hidden="true" style="display: inline-flex; align-items: center; font-size: 1.8rem; line-height: 1;">🎄</span><span>Kerst 2026</span></h2>
+            <div class="christmas-divider"></div>
+            <p class="christmas-sub">Kerstavond en<br>1e Kerstdag<br>vol gereserveerd</p>
+            <p class="christmas-sub">2e Kerstdag à la carte</p>
+
+            <p class="christmas-highlight" style="color: #FFFFFF;">Reserveren kan nu via WhatsApp — slechts een beperkt aantal plekken beschikbaar, reserveer snel!</p>
+            <a href="https://wa.me/34673661461" class="menu-btn" target="_blank" rel="noopener" style="margin-top: 1.5rem;">Reserveer via WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Vaste reserveerbalk -->
+    <div class="reserve-bar">
+        <a href="https://wa.me/34673661461" target="_blank" rel="noopener">📱 Reserveer nu via WhatsApp</a>
+    </div>
 </body>
 </html>
