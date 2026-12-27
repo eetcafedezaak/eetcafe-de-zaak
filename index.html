@@ -1252,27 +1252,59 @@
 
         /* Feestelijke oudejaars- en nieuwjaarsstijl popup */
         .kerst-modal {
-            background: radial-gradient(circle at 8% 16%, rgba(232, 213, 163, 0.16), transparent 18%), radial-gradient(circle at 92% 20%, rgba(201, 169, 98, 0.14), transparent 20%), linear-gradient(145deg, #0F0F0F 0%, #1A1A1A 55%, #101010 100%);
+            background: radial-gradient(circle at 50% 0%, rgba(201, 169, 98, 0.12), transparent 38%), linear-gradient(145deg, #0F0F0F 0%, #171717 55%, #101010 100%);
             border-color: #E8D5A3;
-            box-shadow: 0 0 45px rgba(201, 169, 98, 0.22), 0 10px 40px rgba(0, 0, 0, 0.45);
+            box-shadow: 0 0 55px rgba(201, 169, 98, 0.24), 0 10px 40px rgba(0, 0, 0, 0.55);
         }
 
-        .nieuwjaar-iconen {
+        .nieuwjaar-fotobanner {
+            position: relative;
+            height: 200px;
+            margin: 0 0 1.4rem;
+            overflow: hidden;
+            border: 1px solid rgba(201, 169, 98, 0.5);
+            border-radius: 5px;
+        }
+
+        .nieuwjaar-fotobanner img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 40%;
+        }
+
+        .nieuwjaar-banner-tekst {
+            position: absolute;
+            inset: 0;
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 1.5rem;
-            margin: 0.8rem 0 0.4rem;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.08);
         }
 
-        .nieuwjaar-iconen .vuurwerk {
-            font-size: 2.2rem;
-            line-height: 1;
-        }
-
-        .nieuwjaar-iconen .champagne {
+        .nieuwjaar-banner-tekst .christmas-title {
+            margin-bottom: 0.5rem;
             font-size: 2.5rem;
-            line-height: 1;
+            text-shadow: 0 3px 20px rgba(0, 0, 0, 0.9);
+        }
+
+        .nieuwjaar-jaar {
+            margin: 0.2rem 0 0.3rem;
+            color: #C9A962;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 4px;
+            text-align: center;
+        }
+
+        .kerst-modal .feestdagen-lijst {
+            padding: 0.9rem 1.2rem;
+            border: 1px solid rgba(201, 169, 98, 0.28);
+            background: rgba(12, 12, 12, 0.76);
+            backdrop-filter: blur(5px);
         }
 
         .nieuwjaar-wens {
@@ -1281,7 +1313,7 @@
             padding: 1rem 1.2rem;
             border-top: 1px solid rgba(201, 169, 98, 0.45);
             border-bottom: 1px solid rgba(201, 169, 98, 0.45);
-            background: rgba(201, 169, 98, 0.06);
+            background: rgba(12, 12, 12, 0.84);
             text-align: center;
         }
 
@@ -1303,9 +1335,11 @@
         }
 
         @media (max-width: 768px) {
-            .nieuwjaar-iconen {
-                gap: 1rem;
-                margin: 1rem 0 0.3rem;
+            .nieuwjaar-fotobanner {
+                height: 155px;
+            }
+            .kerst-modal .feestdagen-lijst {
+                padding: 0.7rem 0.85rem;
             }
             .nieuwjaar-wens {
                 padding: 0.9rem 0.7rem;
@@ -1433,18 +1467,18 @@
             <div class="hero-divider"></div>
             <p style="color: #E8D5A3;">Heerlijk eten, mooie wijnen en speciaalbieren in een sfeervolle ambiance</p>
             <div class="openings-lijn feestdagen-openings-blok">
-                <p class="feestdagen-kop">🥂 Aangepaste openingsdagen 🎆</p>
+                <p class="feestdagen-kop">Aangepaste openingsdagen</p>
                 <ul class="feestdagen-lijst">
                     
                     
                     
                     
                     
-                    <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij"><span class="feestdagen-datum">Dinsdag 29 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij"><span class="feestdagen-datum">Woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december</span><span class="feestdagen-status">Gesloten</span></li>
-                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                    <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28, dinsdag 29 en woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
+                    
+                    
+                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december en vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                    
                     <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 2 januari</span><span class="feestdagen-status">Extra geopend!</span></li>
                     <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Zondag 3 januari</span><span class="feestdagen-status">Gesloten</span></li>
                     <li class="feestdagen-noot">Vanaf maandag 4 januari hebben wij weer onze normale openingsdagen en tijden.</li>
@@ -1537,18 +1571,18 @@
         </div>
 
         <div class="feestdagen-licht">
-            <h3 class="feestdagen-kop">🥂 Aangepaste openingsdagen 🎆</h3>
+            <h3 class="feestdagen-kop">Aangepaste openingsdagen</h3>
             <ul class="feestdagen-lijst">
                 
                 
                 
                 
                 
-                <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij"><span class="feestdagen-datum">Dinsdag 29 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij"><span class="feestdagen-datum">Woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december</span><span class="feestdagen-status">Gesloten</span></li>
-                <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28, dinsdag 29 en woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
+                    
+                    
+                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december en vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                
                 <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 2 januari</span><span class="feestdagen-status">Extra geopend!</span></li>
                     <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Zondag 3 januari</span><span class="feestdagen-status">Gesloten</span></li>
                     <li class="feestdagen-noot">Vanaf maandag 4 januari hebben wij weer onze normale openingsdagen en tijden.</li>
@@ -1780,9 +1814,13 @@
     <div class="kerst-modal-overlay" id="kerstPopup" onclick="closeKerstPopupOverlay(event)">
         <div class="kerst-modal" role="dialog" aria-modal="true" aria-labelledby="kerstPopupTitle">
             <button type="button" class="kerst-modal-close" onclick="closeKerstPopup()" aria-label="Sluit nieuwjaarsinformatie">×</button>
-            <div class="nieuwjaar-iconen" aria-hidden="true"><span class="vuurwerk">🎆</span><span class="champagne">🥂</span><span class="vuurwerk">🎆</span></div>
-            <h2 class="christmas-title" id="kerstPopupTitle">Oud &amp; Nieuw</h2>
-            <div class="christmas-divider"></div>
+            <div class="nieuwjaar-fotobanner">
+                <img src="nieuwjaar-achtergrond.jpg" alt="Champagneglazen, een fles champagne en gouden vuurwerk rond de jaarwisseling">
+                <div class="nieuwjaar-banner-tekst">
+                    <h2 class="christmas-title" id="kerstPopupTitle">Oud &amp; Nieuw</h2>
+                    <p class="nieuwjaar-jaar">2026 — 2027</p>
+                </div>
+            </div>
             <p class="christmas-sub" style="margin-bottom: 1rem;">Openingstijden rond de jaarwisseling</p>
             <ul class="feestdagen-lijst">
                 
@@ -1790,11 +1828,11 @@
                 
                 
                 
-                <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij"><span class="feestdagen-datum">Dinsdag 29 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij"><span class="feestdagen-datum">Woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
-                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december</span><span class="feestdagen-status">Gesloten</span></li>
-                <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28, dinsdag 29 en woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
+                    
+                    
+                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december en vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                
                 <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 2 januari</span><span class="feestdagen-status">Extra geopend!</span></li>
                     <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Zondag 3 januari</span><span class="feestdagen-status">Gesloten</span></li>
                     <li class="feestdagen-noot">Vanaf maandag 4 januari hebben wij weer onze normale openingsdagen en tijden.</li>
