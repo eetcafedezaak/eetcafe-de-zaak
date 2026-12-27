@@ -1226,17 +1226,19 @@
             max-width: 700px;
             margin: 0 auto 3rem;
             padding: 2rem;
-            border: 1px solid #C9A962;
+            border: 2px solid #C9A962;
+            background: linear-gradient(135deg, rgba(201, 169, 98, 0.14), rgba(201, 169, 98, 0.04));
+            box-shadow: 0 10px 28px rgba(201, 169, 98, 0.12);
             text-align: center;
         }
 
         .feestdagen-licht .feestdagen-kop {
-            color: #1A1A1A;
+            color: #85621D;
             margin-bottom: 0.4rem;
         }
 
         .feestdagen-licht .feestdagen-intro {
-            color: #1A1A1A;
+            color: #3D3D3D;
             font-weight: 700;
             margin-bottom: 1rem;
         }
@@ -1245,9 +1247,16 @@
             margin-bottom: 0;
         }
 
-        .feestdagen-licht .feestdagen-datum,
+        .feestdagen-licht .feestdagen-datum {
+            color: #85621D;
+        }
+
         .feestdagen-licht .feestdagen-status {
-            color: #1A1A1A;
+            color: #3D3D3D;
+        }
+
+        .feestdagen-licht .feestdagen-noot {
+            color: #3D3D3D;
         }
 
         /* Feestelijke oudejaars- en nieuwjaarsstijl popup */
@@ -1302,9 +1311,18 @@
 
         .kerst-modal .feestdagen-lijst {
             padding: 0.9rem 1.2rem;
-            border: 1px solid rgba(201, 169, 98, 0.28);
-            background: rgba(12, 12, 12, 0.76);
-            backdrop-filter: blur(5px);
+            border: 1px solid rgba(201, 169, 98, 0.5);
+            background: linear-gradient(135deg, rgba(201, 169, 98, 0.18), rgba(201, 169, 98, 0.06));
+            backdrop-filter: blur(6px);
+            box-shadow: inset 0 0 24px rgba(201, 169, 98, 0.05), 0 8px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        .kerst-modal .feestdagen-rij {
+            border-bottom-color: rgba(201, 169, 98, 0.28);
+        }
+
+        .kerst-modal .feestdagen-noot {
+            color: #E8D5A3;
         }
 
         .nieuwjaar-wens {
