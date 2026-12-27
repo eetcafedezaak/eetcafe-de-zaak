@@ -1165,6 +1165,19 @@
             max-width: 560px;
         }
 
+        .feestdagen-noot {
+            display: block;
+            padding: 0.9rem 0 0;
+            color: #FFFFFF;
+            font-weight: 700;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .feestdagen-licht .feestdagen-noot {
+            color: #1A1A1A;
+        }
+
         .feestdagen-rij {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -1237,6 +1250,71 @@
             color: #1A1A1A;
         }
 
+        /* Feestelijke oudejaars- en nieuwjaarsstijl popup */
+        .kerst-modal {
+            background: radial-gradient(circle at 8% 16%, rgba(232, 213, 163, 0.16), transparent 18%), radial-gradient(circle at 92% 20%, rgba(201, 169, 98, 0.14), transparent 20%), linear-gradient(145deg, #0F0F0F 0%, #1A1A1A 55%, #101010 100%);
+            border-color: #E8D5A3;
+            box-shadow: 0 0 45px rgba(201, 169, 98, 0.22), 0 10px 40px rgba(0, 0, 0, 0.45);
+        }
+
+        .nieuwjaar-iconen {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 0.8rem 0 0.4rem;
+        }
+
+        .nieuwjaar-iconen .vuurwerk {
+            font-size: 2.2rem;
+            line-height: 1;
+        }
+
+        .nieuwjaar-iconen .champagne {
+            font-size: 2.5rem;
+            line-height: 1;
+        }
+
+        .nieuwjaar-wens {
+            max-width: 500px;
+            margin: 1.4rem auto 1.2rem;
+            padding: 1rem 1.2rem;
+            border-top: 1px solid rgba(201, 169, 98, 0.45);
+            border-bottom: 1px solid rgba(201, 169, 98, 0.45);
+            background: rgba(201, 169, 98, 0.06);
+            text-align: center;
+        }
+
+        .nieuwjaar-wens .wens-tekst {
+            margin: 0 0 0.6rem;
+            color: #E8D5A3;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            line-height: 1.35;
+        }
+
+        .nieuwjaar-wens .team {
+            margin: 0;
+            color: #FFFFFF;
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .nieuwjaar-iconen {
+                gap: 1rem;
+                margin: 1rem 0 0.3rem;
+            }
+            .nieuwjaar-wens {
+                padding: 0.9rem 0.7rem;
+            }
+            .nieuwjaar-wens .wens-tekst {
+                font-size: 1.2rem;
+            }
+        }
+
         @media (max-width: 768px) {
             .christmas-title {
                 font-size: 1.8rem;
@@ -1274,7 +1352,7 @@
 
     </style>
 
-    <meta name="description" content="Eetcafé-Restaurant De Zaak in C.C. Gran Chaparral, Playa del Inglés, Gran Canaria. Op 26 december vol gereserveerd. Extra geopend op 2 januari; op 31 december en 1 januari gesloten. Reserveer via WhatsApp +34 673 661 461.">
+    <meta name="description" content="Eetcafé-Restaurant De Zaak in C.C. Gran Chaparral, Playa del Inglés, Gran Canaria. Op 28, 29 en 30 december geopend; op 31 december en 1 januari gesloten. Extra geopend op 2 januari en gesloten op 3 januari. Vanaf 4 januari gelden de normale openingsdagen en -tijden. Reserveer via WhatsApp +34 673 661 461.">
     <meta name="keywords" content="restaurant, eetcafé, Gran Canaria, Playa del Inglés, diner, speciaalbieren, wijnen, reserveren">
     <meta name="author" content="De Zaak">
     <meta property="og:title" content="De Zaak | Eetcafé-Restaurant Gran Canaria">
@@ -1355,16 +1433,21 @@
             <div class="hero-divider"></div>
             <p style="color: #E8D5A3;">Heerlijk eten, mooie wijnen en speciaalbieren in een sfeervolle ambiance</p>
             <div class="openings-lijn feestdagen-openings-blok">
-                <p class="feestdagen-kop">🎄 Aangepaste openingsdagen feestdagen 🎄</p>
+                <p class="feestdagen-kop">🥂 Aangepaste openingsdagen 🎆</p>
                 <ul class="feestdagen-lijst">
                     
                     
                     
                     
-                    <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 26 december</span><span class="feestdagen-status">Vol gereserveerd</span></li>
+                    
+                    <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28 december</span><span class="feestdagen-status">Geopend</span></li>
+                    <li class="feestdagen-rij"><span class="feestdagen-datum">Dinsdag 29 december</span><span class="feestdagen-status">Geopend</span></li>
+                    <li class="feestdagen-rij"><span class="feestdagen-datum">Woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
                     <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december</span><span class="feestdagen-status">Gesloten</span></li>
                     <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
                     <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 2 januari</span><span class="feestdagen-status">Extra geopend!</span></li>
+                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Zondag 3 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                    <li class="feestdagen-noot">Vanaf maandag 4 januari hebben wij weer onze normale openingsdagen en tijden.</li>
                 </ul>
             </div>
             <p class="openings-lijn">Wij zijn geopend van maandag tot en met vrijdag<br>
@@ -1454,16 +1537,21 @@
         </div>
 
         <div class="feestdagen-licht">
-            <h3 class="feestdagen-kop">🎄 Aangepaste openingsdagen feestdagen 🎄</h3>
+            <h3 class="feestdagen-kop">🥂 Aangepaste openingsdagen 🎆</h3>
             <ul class="feestdagen-lijst">
                 
                 
                 
                 
-                <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 26 december</span><span class="feestdagen-status">Vol gereserveerd</span></li>
-                <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december</span><span class="feestdagen-status">Gesloten</span></li>
+                
+                <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28 december</span><span class="feestdagen-status">Geopend</span></li>
+                    <li class="feestdagen-rij"><span class="feestdagen-datum">Dinsdag 29 december</span><span class="feestdagen-status">Geopend</span></li>
+                    <li class="feestdagen-rij"><span class="feestdagen-datum">Woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
+                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december</span><span class="feestdagen-status">Gesloten</span></li>
                 <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
                 <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 2 januari</span><span class="feestdagen-status">Extra geopend!</span></li>
+                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Zondag 3 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                    <li class="feestdagen-noot">Vanaf maandag 4 januari hebben wij weer onze normale openingsdagen en tijden.</li>
             </ul>
         </div>
 
@@ -1691,20 +1779,31 @@
     <!-- Kerst popup -->
     <div class="kerst-modal-overlay" id="kerstPopup" onclick="closeKerstPopupOverlay(event)">
         <div class="kerst-modal" role="dialog" aria-modal="true" aria-labelledby="kerstPopupTitle">
-            <button type="button" class="kerst-modal-close" onclick="closeKerstPopup()" aria-label="Sluit kerstinformatie">×</button>
-            <h2 class="christmas-title" id="kerstPopupTitle" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.35rem; line-height: 1.2; text-align: center;"><span aria-hidden="true" style="display: block; font-size: 1.8rem; line-height: 1;">🎄</span><span style="display: block;">Feestdagen 2026</span></h2>
+            <button type="button" class="kerst-modal-close" onclick="closeKerstPopup()" aria-label="Sluit nieuwjaarsinformatie">×</button>
+            <div class="nieuwjaar-iconen" aria-hidden="true"><span class="vuurwerk">🎆</span><span class="champagne">🥂</span><span class="vuurwerk">🎆</span></div>
+            <h2 class="christmas-title" id="kerstPopupTitle">Oud &amp; Nieuw</h2>
             <div class="christmas-divider"></div>
-            <p class="christmas-sub" style="margin-bottom: 1rem;">Aangepaste openingsdagen</p>
+            <p class="christmas-sub" style="margin-bottom: 1rem;">Openingstijden rond de jaarwisseling</p>
             <ul class="feestdagen-lijst">
                 
                 
                 
                 
-                <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 26 december</span><span class="feestdagen-status">Vol gereserveerd</span></li>
-                <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december</span><span class="feestdagen-status">Gesloten</span></li>
+                
+                <li class="feestdagen-rij"><span class="feestdagen-datum">Maandag 28 december</span><span class="feestdagen-status">Geopend</span></li>
+                    <li class="feestdagen-rij"><span class="feestdagen-datum">Dinsdag 29 december</span><span class="feestdagen-status">Geopend</span></li>
+                    <li class="feestdagen-rij"><span class="feestdagen-datum">Woensdag 30 december</span><span class="feestdagen-status">Geopend</span></li>
+                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Donderdag 31 december</span><span class="feestdagen-status">Gesloten</span></li>
                 <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Vrijdag 1 januari</span><span class="feestdagen-status">Gesloten</span></li>
                 <li class="feestdagen-rij"><span class="feestdagen-datum">Zaterdag 2 januari</span><span class="feestdagen-status">Extra geopend!</span></li>
+                    <li class="feestdagen-rij gesloten"><span class="feestdagen-datum">Zondag 3 januari</span><span class="feestdagen-status">Gesloten</span></li>
+                    <li class="feestdagen-noot">Vanaf maandag 4 januari hebben wij weer onze normale openingsdagen en tijden.</li>
             </ul>
+
+            <div class="nieuwjaar-wens">
+                <p class="wens-tekst">Wij wensen jullie een fijne jaarwisseling en een gelukkig en gezond 2027</p>
+                <p class="team">Team Eetcafé de Zaak</p>
+            </div>
 
             <p class="christmas-highlight" style="color: #FFFFFF;">Reserveren kan nu via WhatsApp — slechts een beperkt aantal plekken beschikbaar, reserveer snel!</p>
             <a href="https://wa.me/34673661461" class="menu-btn" target="_blank" rel="noopener" style="margin-top: 1.5rem;">Reserveer via WhatsApp</a>
